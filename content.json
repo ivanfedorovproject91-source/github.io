@@ -193,18 +193,6 @@
     "note": "Urbanist — конструктор российских городов.",
     "links": [
       {
-        "label": "Конфиденциальность",
-        "url": "/urbanist/privacy.html"
-      },
-      {
-        "label": "Условия",
-        "url": "/urbanist/terms.html"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/ivanfedorovproject91-source/urbanist"
-      },
-      {
         "label": "Telegram",
         "url": "https://t.me/urbanist_program_bot"
       },
@@ -215,6 +203,14 @@
       {
         "label": "YouTube",
         "url": "https://www.youtube.com/@UrbanistConstruktor"
+      },
+      {
+        "label": "Android",
+        "url": "https://github.com/ivanfedorovproject91-source/urbanist/actions/runs/46969395822/artifacts/15653758076"
+      },
+      {
+        "label": "Windows",
+        "url": "https://github.com/ivanfedorovproject91-source/urbanist/releases/download/windows-latest/Urbanist-Setup.exe"
       }
     ]
   }
