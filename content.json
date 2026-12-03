@@ -158,8 +158,8 @@
       {
         "icon": "android",
         "label": "Скачать для Android",
-        "sub": "Скоро",
-        "url": "",
+        "sub": "Установщик, обновляется сам",
+        "url": "https://github.com/ivanfedorovproject91-source/urbanist/actions/runs/46969395822/artifacts/15653758076",
         "status": "active"
       },
       {
