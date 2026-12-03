@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1119">
+  <title>Urbanist — конструктор российских городов</title>
+  <meta name="description" content="Urbanist — цифровой конструктор российских городов: метрическая 2D-карта и 3D-вид, библиотека зданий, дороги и железные дороги, районы, рейтинг городов. Браузер, Telegram, ВКонтакте, Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Urbanist — конструктор российских городов">
+  <meta property="og:description" content="Стройте город в метрах: 2D и 3D, дороги, районы, рейтинг. Браузер, Telegram, ВКонтакте, Windows.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Urbanist — главная"><img src="assets/logo.png" alt="Urbanist" width="125" height="26"></a>
+      <nav class="links" aria-label="Разделы"><a href="#features">Возможности</a><a href="#shots">Скриншоты</a><a href="#rating">Рейтинг</a><a href="#platforms">Запуск</a><a href="#faq">Вопросы</a></nav>
+      <a class="cta" id="nav-cta" href="/urbanist/">Запустить</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow" id="h-eyebrow">Конструктор российских городов</div>
+        <h1 id="h-title">Стройте город, который вы себе представляете</h1>
+        <p class="lead" id="h-lead">Urbanist — цифровой конструктор городов в метрах: расставляйте здания, прокладывайте дороги и железные дороги, смотрите на город в 3D.</p>
+        <div class="actions">
+          <a class="btn primary" id="h-primary" href="/urbanist/">Запустить в браузере</a>
+          <a class="btn ghost" id="h-secondary" href="#platforms">Все способы запуска</a>
+        </div>
+        <div class="note" id="h-note">Бесплатно · Без регистрации</div>
+      </div>
+      <div class="hero-img"><img id="h-img" src="assets/hero.webp" alt="Urbanist — конструктор городов" width="1344" height="756"></div>
+    </div>
+
+    <div class="wrap hl" id="hl"></div>
+
+    <section class="wrap" id="features">
+      <div class="head"><div class="kicker">Возможности</div><h2>Не просто здания. Целый город.</h2><p>Всё, что есть в конструкторе сейчас.</p></div>
+      <div class="grid" id="features-grid"></div>
+    </section>
+
+    <section class="wrap" id="shots">
+      <div class="head"><div class="kicker">Скриншоты</div><h2>Так это выглядит</h2></div>
+      <div class="viewer">
+        <div class="win"><i></i><i></i><i></i><span id="s-bar">Urbanist</span></div>
+        <div class="stage" id="s-stage">
+          <img id="s-img" src="assets/shot-3d-city.webp" alt="">
+          <button class="arrow prev" id="s-prev" type="button" aria-label="Назад">‹</button>
+          <button class="arrow next" id="s-next" type="button" aria-label="Вперёд">›</button>
+        </div>
+        <div class="cap"><b id="s-title"></b><p id="s-text"></p></div>
+        <div class="thumbs" id="s-thumbs"></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="rating">
+      <div class="rate">
+        <div>
+          <div class="kicker" id="r-kicker"></div>
+          <h2 id="r-title"></h2>
+          <p id="r-text"></p>
+          <ul class="pts" id="r-pts"></ul>
+        </div>
+        <img id="r-img" src="assets/shot-rating.webp" alt="Рейтинг городов" loading="lazy">
+      </div>
+    </section>
+
+    <section class="wrap" id="platforms">
+      <div class="dl">
+        <div><div class="kicker" id="p-kicker"></div><h2 id="p-title"></h2><p id="p-text"></p></div>
+        <div class="list" id="p-list"></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="faq">
+      <div class="head"><div class="kicker">Вопросы</div><h2>Коротко о главном</h2></div>
+      <div class="faq" id="faq-list"></div>
+    </section>
+
+    <div class="wrap" id="load-error" style="display:none;padding-bottom:60px;color:#8da0b6">
+      Не удалось загрузить содержимое страницы. Обновите страницу или откройте
+      <a href="/urbanist/" style="color:#8cc4f2">конструктор</a> напрямую.
+    </div>
+    <noscript><div class="wrap" style="padding-bottom:60px"><p>Для отображения страницы нужен JavaScript. Конструктор: <a href="/urbanist/">/urbanist/</a></p></div></noscript>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap"><span id="f-note">© Urbanist</span><nav id="f-links"></nav></div>
+  </footer>
+
+  <div class="lb" id="lb" role="dialog" aria-label="Просмотр снимка"><img id="lb-img" alt=""></div>
+  <script src="js/site.js"></script>
+</body>
+</html>
