@@ -131,7 +131,7 @@
         "icon": "browser",
         "label": "Запустить в браузере",
         "sub": "Без установки",
-        "url": "/urbanist/",
+        "url": "https://ivanfedorovproject91-source.github.io/urbanist/",
         "status": "active"
       },
       {
