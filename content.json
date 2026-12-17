@@ -159,7 +159,7 @@
         "icon": "android",
         "label": "Скачать для Android",
         "sub": "Установщик, обновляется сам",
-        "url": "https://github.com/ivanfedorovproject91-source/urbanist/releases/download/android-latest/Urbanist-Android.apk?utm_source=chatgpt.com",
+        "url": "https://github.com/ivanfedorovproject91-source/urbanist/releases/latest/download/urbanist.apk",
         "status": "active"
       },
       {
