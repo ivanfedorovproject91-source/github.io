@@ -138,7 +138,7 @@
         "icon": "windows",
         "label": "Скачать для Windows",
         "sub": "Установщик, обновляется сам",
-        "url": "https://sdmntprdenmarkeast.oaiusercontent.com/files/00000000-76dc-9210-a4ea-306207788acc/raw?se=2026-12-27T08%3A43%3A22Z&sp=r&sv=2026-06-06&sr=b&scid=d33ad364-4eed-5e60-9d05-7d663943932c&skoid=d294dba5-36f7-432b-aab8-935656489847&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-27T06%3A46%3A13Z&ske=2026-12-28T06%3A46%3A13Z&sks=b&skv=2026-06-06&sig=7XJJeT/e/pa7llerBlyjKlLX0g6ygz7zR3Cty4yYAaU%3D",
+        "url": "https://github.com/ivanfedorovproject91-source/urbanist/releases/latest/download/Urbanist-Setup.exe",
         "status": "active"
       },
       {
