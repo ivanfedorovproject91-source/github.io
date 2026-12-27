@@ -138,7 +138,7 @@
         "icon": "windows",
         "label": "Скачать для Windows",
         "sub": "Установщик, обновляется сам",
-        "url": "https://github.com/ivanfedorovproject91-source/urbanist/releases/latest/download/Urbanist-Setup.exe",
+        "url": "https://github.com/ivanfedorovproject91-source/urbanist/releases/latest/download/urbanist-windows-installer.zip?utm_source=chatgpt.com",
         "status": "active"
       },
       {
